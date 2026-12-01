@@ -1,0 +1,28 @@
+# Deployment metadata (contains credentials) — never commit
+rsconnect/
+**/rsconnect/
+
+# R session files
+.RData
+.Rhistory
+.Rproj.user/
+
+# Python
+.venv/
+__pycache__/
+
+# Generated / noisy QA output
+qa_log.txt
+profvis_reactive.html
+profvis_reactive_files/
+
+# Portfolio copy files — personal use only, never push
+**/content/
+**/portfolio_content.R
+**/*Portfolio_Content.docx
+*:Zone.Identifier
+
+# Raw PAHO data (155 MB) and large QA by-products
+sources/
+*.csv
+.RData
